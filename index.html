@@ -4,87 +4,410 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Revanta Markets | Streetwear & More</title>
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZCW2QKRNFB"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
-gtag('config','G-ZCW2QKRNFB');
+function gtag() {
+dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'G-ZCW2QKRNFB');
 </script>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f5f5;color:#111}
-header{background:#080808;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px}
-.logo span{color:#777}
-.header-right{display:flex;align-items:center;gap:10px}
-.social-link{color:white;text-decoration:none;font-size:12px;font-weight:bold;border:1px solid #333;padding:9px 11px;border-radius:4px}
-.social-link:hover{background:white;color:black}
-.cart-button{background:white;color:black;padding:12px 18px;border-radius:4px;cursor:pointer;border:none;font-weight:bold}
-.hero{background:#111;color:white;text-align:center;padding:80px 20px}
-.hero h1{font-size:clamp(35px,6vw,58px);margin-bottom:15px;letter-spacing:2px}
-.hero p{color:#ccc;font-size:17px;margin-bottom:25px}
-.hero a{display:inline-block;background:white;color:black;padding:14px 28px;text-decoration:none;font-weight:bold;border-radius:3px}
-.section-title{text-align:center;padding:45px 15px 15px}
-.section-title h2{font-size:30px;margin-bottom:10px}
-.section-title p{color:#666}
-.availability-warning{max-width:900px;margin:15px auto 5px;padding:12px 18px;background:#fff3cd;border:1px solid #ead28a;border-radius:5px;color:#705400;text-align:center;font-size:13px;font-weight:bold;line-height:1.5}
-.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding:30px 5% 60px;max-width:1500px;margin:auto}
-.product{background:white;border-radius:7px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.07);padding-bottom:20px;position:relative;transition:.2s}
-.product:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(0,0,0,.12)}
-.product-image{width:100%;aspect-ratio:1;background:#eee;overflow:hidden}
-.product-image img{width:100%;height:100%;object-fit:cover;display:block}
-.product-info{padding:15px}
-.product-info h3{font-size:17px;margin-bottom:8px}
-.product-details{color:#666;font-size:13px;margin-bottom:10px;line-height:1.5}
-.price{font-size:21px;font-weight:bold;margin-bottom:10px}
-.stock{font-size:14px;font-weight:bold;margin:12px 0}
-.stock.available{color:#222}
-.stock.low{color:#b36b00}
-.stock.sold-out{color:#c00000}
-.size-label{display:block;font-size:13px;font-weight:bold;margin:12px 0 6px}
-.size-select{width:100%;padding:11px;border:1px solid #ccc;border-radius:4px;background:white;font-size:14px}
-.add-button,.square-button{width:100%;padding:13px;border:none;cursor:pointer;font-weight:bold;border-radius:3px;margin-top:8px}
-.add-button{background:#111;color:white}
-.add-button:hover{background:#333}
-.add-button:disabled,.square-button:disabled{background:#aaa;cursor:not-allowed}
-.square-button{background:#006aff;color:white}
-.square-button:hover{background:#0053cc}
-.cart-section{background:white;max-width:900px;margin:0 auto 60px;padding:25px;border-radius:6px;display:none}
-.cart-section h2{margin-bottom:20px}
-.cart-item{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 0;border-bottom:1px solid #ddd}
-.cart-item-info{flex:1}
-.cart-item-name{font-weight:bold;margin-bottom:5px}
-.cart-item-price{color:#555}
-.quantity-controls{display:flex;align-items:center;gap:8px}
-.quantity-button{width:32px;height:32px;border:none;background:#111;color:white;cursor:pointer;border-radius:3px;font-weight:bold}
-.quantity{min-width:25px;text-align:center;font-weight:bold}
-.remove-button{background:#eee;border:none;padding:8px 12px;cursor:pointer;border-radius:3px}
-.cart-total{font-size:22px;font-weight:bold;margin:20px 0}
-.checkout-button{display:block;width:100%;background:#006aff;color:white;border:none;padding:15px;font-size:16px;font-weight:bold;cursor:pointer;border-radius:3px}
-.empty-cart{color:#777;margin-bottom:10px}
-.cart-note{color:#666;font-size:13px;margin-top:12px;line-height:1.5}
-.trust-section{background:white;padding:50px 20px;text-align:center}
-.trust-section h2{margin-bottom:25px}
-.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:950px;margin:auto}
-.trust-item{padding:22px;border:1px solid #eee;border-radius:6px}
-.trust-item strong{display:block;margin-bottom:8px}
-.trust-item p{color:#666;font-size:14px;line-height:1.5}
-.social-section{text-align:center;padding:50px 20px}
-.social-section h2{margin-bottom:10px}
-.social-section p{color:#666;margin-bottom:20px}
-.social-buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.social-button{background:#111;color:white;text-decoration:none;padding:12px 20px;border-radius:4px;font-weight:bold;font-size:13px}
-footer{background:#080808;color:white;text-align:center;padding:35px 15px}
-footer p{color:#aaa;margin-top:10px;font-size:14px}
-.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%) translateY(100px);background:#111;color:white;padding:13px 20px;border-radius:5px;font-weight:bold;font-size:14px;opacity:0;transition:.3s;z-index:2000}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-@media(max-width:1000px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.trust-grid{grid-template-columns:1fr;max-width:500px}.availability-warning{margin-left:12px;margin-right:12px}}
-@media(max-width:600px){header{padding:18px 5%}.logo{font-size:20px}.social-link{display:none}.hero{padding:70px 20px}.products{gap:12px;padding:20px 12px 40px}.product-info{padding:10px}.product-info h3{font-size:14px}.price{font-size:18px}.cart-item{flex-wrap:wrap}.quantity-controls{order:2}.remove-button{order:3}}
-@media(max-width:360px){.products{grid-template-columns:1fr}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #f5f5f5;
+color: #111;
+}
+
+header {
+background: #080808;
+color: white;
+padding: 20px 6%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.logo {
+font-size: 25px;
+font-weight: 900;
+letter-spacing: 2px;
+}
+.logo span { color: #777; }
+.header-right { display: flex; align-items: center; gap: 10px; }
+
+.social-link {
+color: white;
+text-decoration: none;
+font-size: 12px;
+font-weight: bold;
+border: 1px solid #333;
+padding: 9px 11px;
+border-radius: 4px;
+}
+
+.social-link:hover { background: white; color: black; }
+
+.cart-button {
+background: white;
+color: black;
+padding: 12px 18px;
+border-radius: 4px;
+cursor: pointer;
+border: none;
+font-weight: bold;
+}
+
+.hero {
+background: #111;
+color: white;
+text-align: center;
+padding: 80px 20px;
+}
+
+.hero h1 {
+font-size: clamp(35px, 6vw, 58px);
+margin-bottom: 15px;
+letter-spacing: 2px;
+}
+
+.hero p {
+color: #ccc;
+font-size: 17px;
+margin-bottom: 25px;
+}
+
+.hero a {
+display: inline-block;
+background: white;
+color: black;
+padding: 14px 28px;
+text-decoration: none;
+font-weight: bold;
+border-radius: 3px;
+}
+
+.section-title {
+text-align: center;
+padding: 45px 15px 15px;
+}
+
+.section-title h2 { font-size: 30px; margin-bottom: 10px; }
+.section-title p { color: #666; }
+
+.availability-warning {
+max-width: 900px;
+margin: 15px auto 5px;
+padding: 12px 18px;
+background: #fff3cd;
+border: 1px solid #ead28a;
+border-radius: 5px;
+color: #705400;
+text-align: center;
+font-size: 13px;
+font-weight: bold;
+line-height: 1.5;
+}
+
+.products {
+display: grid;
+grid-template-columns: repeat(4, minmax(0, 1fr));
+gap: 22px;
+padding: 30px 5% 60px;
+max-width: 1500px;
+margin: auto;
+}
+
+.product {
+background: white;
+border-radius: 7px;
+overflow: hidden;
+box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+padding-bottom: 20px;
+position: relative;
+transition: 0.2s;
+}
+
+.product:hover {
+transform: translateY(-3px);
+box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.product-image {
+width: 100%;
+aspect-ratio: 1 / 1;
+background: #eee;
+overflow: hidden;
+}
+
+.product-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.product-info { padding: 15px; }
+.product-info h3 { font-size: 17px; margin-bottom: 8px; }
+
+.product-details {
+color: #666;
+font-size: 13px;
+margin-bottom: 10px;
+line-height: 1.5;
+}
+
+.price {
+font-size: 21px;
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+.stock {
+font-size: 14px;
+font-weight: bold;
+margin: 12px 0;
+}
+
+.stock.available { color: #222; }
+.stock.low { color: #b36b00; }
+.stock.sold-out { color: #c00000; }
+
+.size-label {
+display: block;
+font-size: 13px;
+font-weight: bold;
+margin: 12px 0 6px;
+}
+
+.size-select {
+width: 100%;
+padding: 11px;
+border: 1px solid #ccc;
+border-radius: 4px;
+background: white;
+font-size: 14px;
+}
+
+.add-button, .square-button {
+width: 100%;
+padding: 13px;
+border: none;
+cursor: pointer;
+font-weight: bold;
+border-radius: 3px;
+margin-top: 8px;
+}
+
+.add-button { background: #111; color: white; }
+.add-button:hover { background: #333; }
+
+.square-button {
+background: #006aff;
+color: white;
+}
+
+.square-button:hover { background: #0053cc; }
+
+.add-button:disabled, .square-button:disabled {
+background: #aaa;
+cursor: not-allowed;
+}
+
+.cart-section {
+background: white;
+max-width: 900px;
+margin: 0 auto 60px;
+padding: 25px;
+border-radius: 6px;
+display: none;
+}
+
+.cart-section h2 { margin-bottom: 20px; }
+
+.cart-item {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+padding: 15px 0;
+border-bottom: 1px solid #ddd;
+}
+
+.cart-item-info { flex: 1; }
+.cart-item-name { font-weight: bold; margin-bottom: 5px; }
+.cart-item-price { color: #555; }
+
+.quantity-controls {
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+.quantity-button {
+width: 32px;
+height: 32px;
+border: none;
+background: #111;
+color: white;
+cursor: pointer;
+border-radius: 3px;
+font-weight: bold;
+}
+
+.quantity { min-width: 25px; text-align: center; font-weight: bold; }
+
+.remove-button {
+background: #eee;
+border: none;
+padding: 8px 12px;
+cursor: pointer;
+border-radius: 3px;
+}
+
+.cart-total {
+font-size: 22px;
+font-weight: bold;
+margin: 20px 0;
+}
+
+.checkout-button {
+display: block;
+width: 100%;
+background: #006aff;
+color: white;
+border: none;
+padding: 15px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+border-radius: 3px;
+}
+
+.empty-cart { color: #777; margin-bottom: 10px; }
+
+.cart-note {
+color: #666;
+font-size: 13px;
+margin-top: 12px;
+line-height: 1.5;
+}
+
+.trust-section {
+background: white;
+padding: 50px 20px;
+text-align: center;
+}
+
+.trust-section h2 { margin-bottom: 25px; }
+
+.trust-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+max-width: 950px;
+margin: auto;
+}
+
+.trust-item {
+padding: 22px;
+border: 1px solid #eee;
+border-radius: 6px;
+}
+
+.trust-item strong { display: block; margin-bottom: 8px; }
+
+.trust-item p {
+color: #666;
+font-size: 14px;
+line-height: 1.5;
+}
+
+.social-section { text-align: center; padding: 50px 20px; }
+.social-section h2 { margin-bottom: 10px; }
+.social-section p { color: #666; margin-bottom: 20px; }
+
+.social-buttons {
+display: flex;
+justify-content: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.social-button {
+background: #111;
+color: white;
+text-decoration: none;
+padding: 12px 20px;
+border-radius: 4px;
+font-weight: bold;
+font-size: 13px;
+}
+
+footer {
+background: #080808;
+color: white;
+text-align: center;
+padding: 35px 15px;
+}
+
+footer p { color: #aaa; margin-top: 10px; font-size: 14px; }
+
+.toast {
+position: fixed;
+bottom: 25px;
+left: 50%;
+transform: translateX(-50%) translateY(100px);
+background: #111;
+color: white;
+padding: 13px 20px;
+border-radius: 5px;
+font-weight: bold;
+font-size: 14px;
+opacity: 0;
+transition: 0.3s;
+z-index: 2000;
+}
+
+.toast.show {
+opacity: 1;
+transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 1000px) {
+.products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.trust-grid { grid-template-columns: 1fr; max-width: 500px; }
+.availability-warning { margin-left: 12px; margin-right: 12px; }
+}
+
+@media (max-width: 600px) {
+header { padding: 18px 5%; }
+.logo { font-size: 20px; }
+.social-link { display: none; }
+.hero { padding: 70px 20px; }
+.products { gap: 12px; padding: 20px 12px 40px; }
+.product-info { padding: 10px; }
+.product-info h3 { font-size: 14px; }
+.price { font-size: 18px; }
+.cart-item { flex-wrap: wrap; }
+.quantity-controls { order: 2; }
+.remove-button { order: 3; }
+}
+
+@media (max-width: 360px) {
+.products { grid-template-columns: 1fr; }
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -118,15 +441,26 @@ footer p{color:#aaa;margin-top:10px;font-size:14px}
 <div id="cart-items"></div>
 <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
 <button class="checkout-button" onclick="checkout()">Continue to Square Checkout</button>
-<p class="cart-note">Square checkout links are set up individually. Multiple products in your cart must be checked out one product at a time. If Square asks for a size, choose the same size selected on this website.</p>
+<p class="cart-note">
+Square checkout links are set up individually. Multiple products in your cart must be checked out one product at a time. If Square asks for a size, choose the same size selected on this website.
+</p>
 </section>
 
 <section class="trust-section">
 <h2>WHY REVANTA MARKETS?</h2>
 <div class="trust-grid">
-<div class="trust-item"><strong>🔥 GREAT FINDS</strong><p>New products will be added as the collection grows.</p></div>
-<div class="trust-item"><strong>💳 SECURE CHECKOUT</strong><p>Payments are handled through Square.</p></div>
-<div class="trust-item"><strong>📦 LIMITED STOCK</strong><p>Stock is limited while supplies last.</p></div>
+<div class="trust-item">
+<strong>🔥 GREAT FINDS</strong>
+<p>New products will be added as the collection grows.</p>
+</div>
+<div class="trust-item">
+<strong>💳 SECURE CHECKOUT</strong>
+<p>Payments are handled through Square.</p>
+</div>
+<div class="trust-item">
+<strong>📦 LIMITED STOCK</strong>
+<p>Stock is limited while supplies last.</p>
+</div>
 </div>
 </section>
 
@@ -149,367 +483,459 @@ footer p{color:#aaa;margin-top:10px;font-size:14px}
 
 <script>
 
-// UPDATED INVENTORY
+// REVANTA MARKETS UPDATED INVENTORY
 
 const products = [
+
 {
-id:1,
-name:"Black Chrome Hearts Socks",
-price:25,
-stock:2,
-squareLink:"https://square.link/u/5KX6Vry8",
-images:["black%20chrome%20heart%20sock.png"],
-details:"$25 per pair • 2 available"
+id: 1,
+name: "Chanel Beanie - White & Black",
+price: 50,
+stock: 1,
+squareLink: "https://square.link/u/OGm0l2JN",
+image: "chanel beanie white and black.jpeg"
 },
+
 {
-id:2,
-name:"White Chrome Hearts Socks",
-price:25,
-stock:2,
-squareLink:"https://square.link/u/M9dQy9zj",
-images:["white%20chrome%20heart%20socks.png"],
-details:"$25 per pair • 2 available"
+id: 2,
+name: "Chanel Beanie - Black",
+price: 50,
+stock: 1,
+squareLink: "https://square.link/u/OGm0l2JN",
+image: "chanel beanie.jpeg"
 },
+
 {
-id:3,
-name:"Black Lululemon Set",
-price:120,
-sizes:["4","8"],
-sizeStock:{"4":1,"8":1},
-squareLink:"https://square.link/u/JuVMVZzF",
-images:["black%20lulu%20set.jpeg"],
-details:"Black set • Sizes 4 and 8 available"
+id: 3,
+name: "Black Lululemon Set",
+price: 120,
+sizes: ["4", "8"],
+sizeStock: {
+"4": 1,
+"8": 1
 },
-{
-id:4,
-name:"Chanel Beanie — White & Black",
-price:50,
-stock:1,
-squareLink:"https://square.link/u/OGm0l2JN",
-images:["chanel%20beanie%20white%20and%20black.jpeg"],
-details:"1 available"
+squareLink: "https://square.link/u/JuVMVZzF",
+image: "black lulu set.jpeg"
 },
+
 {
-id:5,
-name:"Chanel Beanie — Black",
-price:50,
-stock:1,
-squareLink:"",
-images:["chanel%20beanie.jpeg"],
-details:"1 available"
+id: 4,
+name: "Black Chrome Hearts Socks",
+price: 25,
+stock: 2,
+squareLink: "https://square.link/u/5KX6Vry8",
+image: "black chrome heart sock.png"
 },
+
 {
-id:6,
-name:"Black Moncler Beanie",
-price:50,
-stock:2,
-squareLink:"https://square.link/u/KvSoww1O",
-images:["moncler%20beanie.jpeg"],
-details:"2 available"
+id: 5,
+name: "White Chrome Hearts Socks",
+price: 25,
+stock: 2,
+squareLink: "https://square.link/u/M9dQy9zj",
+image: "white chrome heart socks.png"
 },
+
 {
-id:7,
-name:"Black Alo Set",
-price:150,
-sizes:["Small","Medium","XL"],
-sizeStock:{"Small":1,"Medium":1,"XL":1},
-squareLink:"https://square.link/u/bgFFyKps",
-images:["black%20alo.jpeg"],
-details:"1 available in each size"
+id: 6,
+name: "Moncler Beanie",
+price: 50,
+stock: 2,
+squareLink: "https://square.link/u/KvSoww1O",
+image: "moncler beanie.jpeg"
 },
+
 {
-id:8,
-name:"Grey Alo Set",
-price:150,
-sizes:["Small","Medium"],
-sizeStock:{"Small":1,"Medium":1},
-squareLink:"https://square.link/u/jV83Cbrr",
-images:["grey%20alo.jpeg"],
-details:"1 available in each size"
+id: 7,
+name: "Black Alo Set",
+price: 150,
+sizes: ["Small", "Medium", "XL"],
+sizeStock: {
+"Small": 1,
+"Medium": 1,
+"XL": 1
 },
+squareLink: "https://square.link/u/bgFFyKps",
+image: "black alo.jpeg"
+},
+
 {
-id:9,
-name:"Black Supreme Set",
-price:150,
-sizes:["Small","Medium","Large","XL"],
-sizeStock:{"Small":1,"Medium":1,"Large":1,"XL":1},
-squareLink:"https://square.link/u/owJV2d7T",
-images:["black%20supreme.jpeg"],
-details:"1 available in each size"
+id: 8,
+name: "Grey Alo Set",
+price: 150,
+sizes: ["Small", "Medium"],
+sizeStock: {
+"Small": 1,
+"Medium": 1
+},
+squareLink: "https://square.link/u/jV83Cbrr",
+image: "grey alo .jpeg"
+},
+
+{
+id: 9,
+name: "Black Supreme Set",
+price: 150,
+sizes: ["Small", "Medium", "Large", "XL"],
+sizeStock: {
+"Small": 1,
+"Medium": 1,
+"Large": 1,
+"XL": 1
+},
+squareLink: "https://square.link/u/owJV2d7T",
+image: "black supreme.jpeg"
 }
+
 ];
 
-let cart=[];
+let cart = [];
 
-try{
-const saved=JSON.parse(localStorage.getItem("revantaCartV3")||"[]");
-if(Array.isArray(saved)){
-cart=saved.filter(item=>{
-const product=products.find(p=>p.id===item.id);
-if(!product||!Number.isInteger(item.quantity)||item.quantity<1)return false;
-const size=item.size||"";
-const stock=product.sizeStock?(product.sizeStock[size]||0):product.stock;
-return stock>0&&item.quantity<=stock;
-}).map(item=>({...item,size:item.size||""}));
+try {
+const savedCart = JSON.parse(localStorage.getItem("revantaCartV2") || "[]");
+
+if (Array.isArray(savedCart)) {
+cart = savedCart.filter(item =>
+products.some(product => product.id === item.id) &&
+Number.isInteger(item.quantity) &&
+item.quantity > 0
+);
 }
-}catch(error){cart=[];}
-
-function saveCart(){
-localStorage.setItem("revantaCartV3",JSON.stringify(cart));
+} catch (error) {
+cart = [];
 }
 
-function getSelectedSize(id){
-const select=document.getElementById("size-"+id);
-return select?select.value:"";
+function saveCart() {
+localStorage.setItem("revantaCartV2", JSON.stringify(cart));
 }
 
-function getProductStock(product,size=""){
-if(product.sizeStock)return product.sizeStock[size]||0;
-return product.stock||0;
+function getSelectedSize(productId) {
+const select = document.getElementById(`size-${productId}`);
+return select ? select.value : "";
 }
 
-function getCartQuantity(id,size=""){
-return cart.filter(item=>item.id===id&&(item.size||"")===size)
-.reduce((sum,item)=>sum+item.quantity,0);
+function getProductStock(product, size = "") {
+if (product.sizeStock && size) {
+return product.sizeStock[size] ?? 0;
+}
+return product.stock ?? 0;
 }
 
-const productsContainer=document.getElementById("products");
+function getCartQuantity(productId, size = "") {
+return cart
+.filter(item => item.id === productId && item.size === size)
+.reduce((sum, item) => sum + item.quantity, 0);
+}
 
-products.forEach(product=>{
-const card=document.createElement("div");
-card.className="product";
+const productsContainer = document.getElementById("products");
 
-const sizeHTML=product.sizes?`
+products.forEach(product => {
+
+const card = document.createElement("div");
+card.className = "product";
+
+let sizeHTML = "";
+
+if (product.sizes) {
+sizeHTML = `
 <label class="size-label" for="size-${product.id}">Select size</label>
 <select class="size-select" id="size-${product.id}">
-${product.sizes.map(size=>`<option value="${size}">Size ${size}</option>`).join("")}
-</select>`:"";
+${product.sizes.map(size =>
+`<option value="${size}">Size ${size}</option>`
+).join("")}
+</select>
+`;
+}
 
-card.innerHTML=`
+card.innerHTML = `
 <div class="product-image">
-<img id="image-${product.id}" src="${product.images[0]}" alt="${product.name}" onerror="imageError(this)">
+<img
+src="${encodeURI(product.image)}"
+alt="${product.name}"
+onerror="imageError(this)"
+>
 </div>
+
 <div class="product-info">
 <h3>${product.name}</h3>
-${product.details?`<div class="product-details">${product.details}</div>`:""}
 <div class="price">$${product.price.toFixed(2)}</div>
 ${sizeHTML}
 <div class="stock" id="stock-${product.id}"></div>
-<button class="add-button" id="add-${product.id}" onclick="addToCart(${product.id})">ADD TO CART</button>
-<button class="square-button" id="buy-${product.id}" onclick="buyNow(${product.id})">BUY NOW WITH SQUARE</button>
-</div>`;
+<button
+class="add-button"
+id="add-${product.id}"
+onclick="addToCart(${product.id})"
+>ADD TO CART</button>
+<button
+class="square-button"
+id="buy-${product.id}"
+onclick="buyNow(${product.id})"
+>BUY NOW WITH SQUARE</button>
+</div>
+`;
+
 productsContainer.appendChild(card);
 });
 
-function imageError(image){
-image.onerror=null;
-image.alt="Image unavailable. Check that the filename matches the file in GitHub.";
-image.style.objectFit="contain";
+function imageError(image) {
+image.onerror = null;
+image.alt = "Image unavailable. Check the exact filename in GitHub.";
+image.style.objectFit = "contain";
 image.removeAttribute("src");
 }
 
-function updateStockDisplay(id){
-const product=products.find(p=>p.id===id);
-if(!product)return;
+function updateStockDisplay(productId) {
 
-const size=getSelectedSize(id);
-const stock=getProductStock(product,size);
-const remaining=Math.max(0,stock-getCartQuantity(id,size));
+const product = products.find(p => p.id === productId);
+if (!product) return;
 
-const stockElement=document.getElementById("stock-"+id);
-const addButton=document.getElementById("add-"+id);
-const buyButton=document.getElementById("buy-"+id);
+const size = getSelectedSize(productId);
+const stock = getProductStock(product, size);
+const quantityInCart = getCartQuantity(productId, size);
+const remaining = Math.max(0, stock - quantityInCart);
 
-stockElement.classList.remove("available","low","sold-out");
+const stockElement = document.getElementById(`stock-${productId}`);
+const addButton = document.getElementById(`add-${productId}`);
+const buyButton = document.getElementById(`buy-${productId}`);
 
-if(remaining===0){
-stockElement.textContent="SOLD OUT";
+stockElement.classList.remove("available", "low", "sold-out");
+
+if (remaining === 0) {
+stockElement.textContent = "SOLD OUT";
 stockElement.classList.add("sold-out");
-addButton.disabled=true;
-addButton.textContent="SOLD OUT";
-buyButton.disabled=true;
-}else{
-stockElement.textContent=remaining+" left";
-stockElement.classList.add(remaining===1?"low":"available");
-addButton.disabled=false;
-addButton.textContent="ADD TO CART";
-buyButton.disabled=!product.squareLink;
-buyButton.textContent=product.squareLink?"BUY NOW WITH SQUARE":"SQUARE LINK COMING SOON";
+addButton.disabled = true;
+addButton.textContent = "SOLD OUT";
+buyButton.disabled = true;
+} else {
+stockElement.textContent = `${remaining} left`;
+stockElement.classList.add(remaining === 1 ? "low" : "available");
+addButton.disabled = false;
+addButton.textContent = "ADD TO CART";
+buyButton.disabled = false;
 }
 }
 
-function updateAllStockDisplays(){
-products.forEach(product=>updateStockDisplay(product.id));
+function updateAllStockDisplays() {
+products.forEach(product => updateStockDisplay(product.id));
 }
 
-document.addEventListener("change",event=>{
-if(event.target.classList.contains("size-select")){
-const id=Number(event.target.id.replace("size-",""));
-updateStockDisplay(id);
+document.addEventListener("change", function(event) {
+if (event.target.classList.contains("size-select")) {
+const productId = Number(event.target.id.replace("size-", ""));
+updateStockDisplay(productId);
 }
 });
 
 let toastTimeout;
 
-function showToast(message){
-const toast=document.getElementById("toast");
-toast.textContent=message;
+function showToast(message) {
+const toast = document.getElementById("toast");
+toast.textContent = message;
 toast.classList.add("show");
+
 clearTimeout(toastTimeout);
-toastTimeout=setTimeout(()=>toast.classList.remove("show"),2200);
+
+toastTimeout = setTimeout(() => {
+toast.classList.remove("show");
+}, 2000);
 }
 
-function addToCart(id){
-const product=products.find(p=>p.id===id);
-if(!product)return;
+function addToCart(productId) {
 
-const size=getSelectedSize(id);
-const stock=getProductStock(product,size);
+const product = products.find(p => p.id === productId);
+if (!product) return;
 
-if(stock===0||getCartQuantity(id,size)>=stock){
+const size = getSelectedSize(productId);
+const stock = getProductStock(product, size);
+const quantityInCart = getCartQuantity(productId, size);
+
+if (stock === 0 || quantityInCart >= stock) {
 showToast("No more available in this size.");
 return;
 }
 
-const existing=cart.find(item=>item.id===id&&(item.size||"")===size);
+const existingItem = cart.find(item =>
+item.id === productId && item.size === size
+);
 
-if(existing){
-existing.quantity++;
-}else{
+if (existingItem) {
+existingItem.quantity++;
+} else {
 cart.push({
-id:product.id,
-name:product.name,
-price:product.price,
-quantity:1,
-size
+id: product.id,
+name: product.name,
+price: product.price,
+quantity: 1,
+size: size
 });
 }
 
 saveCart();
 updateCart();
 updateAllStockDisplays();
-showToast(product.name+" added to cart!");
+showToast(product.name + " added to cart!");
 }
 
-function removeFromCart(id,size=""){
-cart=cart.filter(item=>!(item.id===id&&(item.size||"")===size));
+function removeFromCart(productId, size) {
+
+cart = cart.filter(item =>
+!(item.id === productId && item.size === size)
+);
+
 saveCart();
 updateCart();
 updateAllStockDisplays();
 }
 
-function changeQuantity(id,size,change){
-const product=products.find(p=>p.id===id);
-const item=cart.find(entry=>entry.id===id&&(entry.size||"")===size);
-if(!product||!item)return;
+function changeQuantity(productId, size, change) {
 
-const next=item.quantity+change;
+const product = products.find(p => p.id === productId);
 
-if(next<=0){
-removeFromCart(id,size);
+const item = cart.find(item =>
+item.id === productId && item.size === size
+);
+
+if (!product || !item) return;
+
+const newQuantity = item.quantity + change;
+
+if (newQuantity <= 0) {
+removeFromCart(productId, size);
 return;
 }
 
-if(next>getProductStock(product,size)){
+const stock = getProductStock(product, size);
+
+if (newQuantity > stock) {
 showToast("No more available in this size.");
 return;
 }
 
-item.quantity=next;
+item.quantity = newQuantity;
+
 saveCart();
 updateCart();
 updateAllStockDisplays();
 }
 
-function updateCart(){
-const count=cart.reduce((sum,item)=>sum+item.quantity,0);
-const total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+function updateCart() {
 
-document.getElementById("cart-count").textContent=count;
-document.getElementById("cart-total").textContent=total.toFixed(2);
+let totalItems = 0;
+let totalPrice = 0;
 
-const list=document.getElementById("cart-items");
-list.innerHTML="";
+cart.forEach(item => {
+totalItems += item.quantity;
+totalPrice += item.price * item.quantity;
+});
 
-if(cart.length===0){
-list.innerHTML='<p class="empty-cart">Your cart is empty.</p>';
+document.getElementById("cart-count").textContent = totalItems;
+
+const cartItems = document.getElementById("cart-items");
+cartItems.innerHTML = "";
+
+if (cart.length === 0) {
+cartItems.innerHTML =
+'<p class="empty-cart">Your cart is empty.</p>';
 }
 
-cart.forEach(item=>{
-const row=document.createElement("div");
-row.className="cart-item";
-const sizeText=item.size?" • Size "+item.size:"";
+cart.forEach(item => {
 
-row.innerHTML=`
+const row = document.createElement("div");
+row.className = "cart-item";
+
+const sizeText = item.size ? ` • Size ${item.size}` : "";
+
+row.innerHTML = `
 <div class="cart-item-info">
 <div class="cart-item-name">${item.name}${sizeText}</div>
 <div class="cart-item-price">$${item.price.toFixed(2)} each</div>
 </div>
-<div class="quantity-controls">
-<button class="quantity-button" onclick="changeQuantity(${item.id},${JSON.stringify(item.size||"")},-1)">−</button>
-<span class="quantity">${item.quantity}</span>
-<button class="quantity-button" onclick="changeQuantity(${item.id},${JSON.stringify(item.size||"")},1)">+</button>
-</div>
-<button class="remove-button" onclick="removeFromCart(${item.id},${JSON.stringify(item.size||"")})">Remove</button>`;
 
-list.appendChild(row);
+<div class="quantity-controls">
+<button class="quantity-button"
+onclick="changeQuantity(${item.id}, ${JSON.stringify(item.size)}, -1)">−</button>
+<span class="quantity">${item.quantity}</span>
+<button class="quantity-button"
+onclick="changeQuantity(${item.id}, ${JSON.stringify(item.size)}, 1)">+</button>
+</div>
+
+<button class="remove-button"
+onclick="removeFromCart(${item.id}, ${JSON.stringify(item.size)})">Remove</button>
+`;
+
+cartItems.appendChild(row);
 });
+
+document.getElementById("cart-total").textContent =
+totalPrice.toFixed(2);
 }
 
-function buyNow(id){
-const product=products.find(p=>p.id===id);
-if(!product)return;
+function buyNow(productId) {
 
-if(!product.squareLink){
-showToast("Square checkout link has not been added yet.");
+const product = products.find(p => p.id === productId);
+if (!product || !product.squareLink) {
+showToast("Square checkout link unavailable.");
 return;
 }
 
-const size=getSelectedSize(id);
+const size = getSelectedSize(productId);
+const stock = getProductStock(product, size);
 
-if(getProductStock(product,size)<=0){
+if (stock <= 0) {
 showToast("This product or size is sold out.");
 return;
 }
 
-if(product.sizes){
-alert("You selected size "+size+". If Square asks for a size, choose size "+size+" there too.");
+if (product.sizes) {
+alert(
+`You selected size ${size}. If Square asks you to choose a size, select size ${size} there too.`
+);
 }
 
-window.location.href=product.squareLink;
+window.location.href = product.squareLink;
 }
 
-function toggleCart(){
-const section=document.getElementById("cart-section");
-const isOpen=section.style.display==="block";
-section.style.display=isOpen?"none":"block";
-if(!isOpen)section.scrollIntoView({behavior:"smooth"});
+function toggleCart() {
+
+const section = document.getElementById("cart-section");
+const isOpen = section.style.display === "block";
+
+section.style.display = isOpen ? "none" : "block";
+
+if (!isOpen) {
+section.scrollIntoView({ behavior: "smooth" });
+}
 }
 
-function checkout(){
-if(cart.length===0){
+function checkout() {
+
+if (cart.length === 0) {
 showToast("Your cart is empty!");
 return;
 }
 
-if(cart.length>1||cart[0].quantity>1){
-alert("Your Square links are set up for individual products. Please check out one product at a time using the BUY NOW WITH SQUARE button.");
+if (cart.length > 1 || cart[0].quantity > 1) {
+alert(
+"Your Square links are set up for individual products. Please check out one product at a time using the BUY NOW WITH SQUARE button."
+);
 return;
 }
 
-const item=cart[0];
-const product=products.find(p=>p.id===item.id);
+const item = cart[0];
+const product = products.find(p => p.id === item.id);
 
-if(!product||!product.squareLink){
-showToast("A Square checkout link has not been added for this product yet.");
+if (!product || !product.squareLink) {
+showToast("Square checkout link unavailable.");
 return;
 }
 
-if(item.size){
-alert("Your cart has size "+item.size+". If Square asks for a size, choose size "+item.size+" again.");
+if (item.size) {
+alert(
+`Your cart has size ${item.size}. If Square asks for a size, choose size ${item.size} again.`
+);
 }
 
-window.location.href=product.squareLink;
+window.location.href = product.squareLink;
 }
 
 updateAllStockDisplays();
